@@ -1,0 +1,16 @@
+import java.util.Scanner;
+public class Main{
+    static double calculateArea(double radius){
+        double a =(3.14*(radius)*(radius));
+        return a;
+    }
+public static void main(String[]arg){
+    Scanner sc = new Scanner (System.in);
+    System.out.print("Enter the radius: ");
+    double radius = sc.nextDouble();
+    double area = calculateArea(radius);
+      System.out.println("Area of circle = " + area);
+      sc.close();
+    
+}
+}
